@@ -1,0 +1,12 @@
+{
+  "betaActive": true,
+  "minVersionCode": 8,
+  "betaLockMessageAr": "يتوفر تحديث إجباري (v1.7.0 — نسخة القصر الزجاجي)! اضغط تحديث للنسخة الجديدة الآن للاستمرار.",
+  "betaLockMessageEn": "Mandatory update v1.7.0 (Palace Glass Edition) is required. Tap Update to continue.",
+  "versionCode": 8,
+  "versionName": "1.7.0",
+  "apkUrl": "https://github.com/virusxvci/VirusPlaysPes/releases/download/v1.7.0/VirusPlaysPes-v1.7.0-release.apk",
+  "notesAr": "نسخة القصر الزجاجي الجديدة (Glassmorphism + Animations) + إصلاح Dual SIM + تمويه كامل للمحرك.",
+  "notesEn": "New Luxury Glass Palace UI + Animations + Dual-SIM Fix + Full Engine Stealth.",
+  "sha256": "db0ce214214ca4f9ea4b1c222262e4d7342817de26e501468bed2b46576599c2"
+}
