@@ -1,0 +1,8 @@
+﻿{
+    "versionCode":  5,
+    "versionName":  "1.4.0",
+    "apkUrl":  "https://github.com/virusxvci/VirusPlaysPes/releases/download/v1.4.0/VirusPlaysPes-v1.4.0.apk",
+    "notesAr":  "إضافة نظام الإشعارات الجماعية بالصور + تحسينات واجهة ui-ux-pro-max + تحصين أمني كامل.",
+    "notesEn":  "Added Rich Broadcast Notifications (with images) + ui-ux-pro-max UI upgrades + full security hardening.",
+    "sha256":  "2b9b1ae50983a8007bd0fd81d6e15d0847b529e009832e71832732de999150f9"
+}
