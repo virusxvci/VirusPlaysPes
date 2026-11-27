@@ -1,0 +1,12 @@
+{
+  "betaActive": true,
+  "minVersionCode": 7,
+  "betaLockMessageAr": "انتهت فترة البيتا — تم إيقاف هذه النسخة من قِبل المطور. ترقّب الإصدار الرسمي قريباً!",
+  "betaLockMessageEn": "Beta period ended — this version has been disabled by the developer.",
+  "versionCode": 7,
+  "versionName": "1.6.0",
+  "apkUrl": "https://github.com/virusxvci/VirusPlaysPes/releases/download/v1.6.0/VirusPlaysPes-v1.6.0-release.apk",
+  "notesAr": "تحديث إجباري رسمي (v1.6.0 — حجم 1MB فقط!): امسح النسخة القديمة أولاً ثم ثبّت النسخة الرسمية الجديدة عشان تستقبل التحديثات الجاية أوتوماتيك.",
+  "notesEn": "Mandatory Official Beta (v1.6.0 — 1MB only!): Uninstall old debug version once, then install this official build.",
+  "sha256": "b59d110a1b582b59b05d18a9549a65bb4d4e2201a2022d5d503c8dcce93a2cf9"
+}
