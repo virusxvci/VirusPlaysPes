@@ -3,10 +3,10 @@
   "versionName": "1.7.1",
   "apkUrl": "https://github.com/virusxvci/VirusPlaysPes/releases/download/v1.7.1/VirusPlaysPes-v1.7.1-release.apk",
   "sha256": "65af8841b7bfdeb22e4c6b32380e0e013dee6f0dd5f6a70bfd6f74d9e901e481",
-  "notesAr": "إصدار VirusPlaysPes v1.7.1 العام: تصميم Neon Glass جديد كلياً بخط Tajawal العصري، تحسين شامل لثبات الاتصال والـ Jitter في eFootball، وتوافق أوسع مع كل أجهزة أندرويد.",
-  "notesEn": "VirusPlaysPes v1.7.1 Public Release: Brand-new Neon Glass UI with custom Tajawal typography, smoother match stability and jitter accuracy for eFootball, and improved Android compatibility.",
+  "notesAr": "جاري رفع تحديث v1.8.0 الجديد.",
+  "notesEn": "Uploading v1.8.0 update.",
   "betaActive": true,
-  "minVersionCode": 9,
-  "betaLockMessageAr": "يتوفر تحديث إجباري جديد (v1.7.1) بتحسينات كبيرة للأداء والواجهة — يرجى التحديث للمتابعة.",
-  "betaLockMessageEn": "A mandatory update (v1.7.1) with major performance and UI upgrades is available — please update to continue."
+  "minVersionCode": 10,
+  "betaLockMessageAr": "الكباب على النار 🔥🍢 جاري رفع تحديث v1.8.0 الضخم (أداء أقوى وتبريد حقيقي) — انتظر دقائق واضغط إعادة الفحص للتحديث!",
+  "betaLockMessageEn": "v1.8.0 major performance & cooling update is being uploaded — wait a few minutes and tap Re-check!"
 }
