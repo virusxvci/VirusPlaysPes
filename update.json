@@ -1,12 +1,12 @@
 {
-  "versionCode": 9,
-  "versionName": "1.7.1",
-  "apkUrl": "https://github.com/virusxvci/VirusPlaysPes/releases/download/v1.7.1/VirusPlaysPes-v1.7.1-release.apk",
-  "sha256": "65af8841b7bfdeb22e4c6b32380e0e013dee6f0dd5f6a70bfd6f74d9e901e481",
-  "notesAr": "جاري رفع تحديث v1.8.0 الجديد.",
-  "notesEn": "Uploading v1.8.0 update.",
+  "versionCode": 10,
+  "versionName": "1.8.0",
+  "apkUrl": "https://github.com/virusxvci/VirusPlaysPes/releases/download/v1.8.0/VirusPlaysPes-v1.8.0-release.apk",
+  "sha256": "8ebb61d1e5bcca7402cf2a08a95466a81299909f59d6d90ba8315e95b07faf9c",
+  "notesAr": "إصدار VirusPlaysPes v1.8.0 الجديد: استرجاع أقصى سلاسة في الماتش، تقليل ملحوظ في حرارة الموبايل واستهلاك البطارية، وواجهة Neon Glass أنضف بتبويبين فقط.",
+  "notesEn": "VirusPlaysPes v1.8.0: Snappier match responsiveness, significantly reduced device heat and battery drain, and cleaner 2-tab Neon Glass UI.",
   "betaActive": true,
   "minVersionCode": 10,
-  "betaLockMessageAr": "الكباب على النار 🔥🍢 جاري رفع تحديث v1.8.0 الضخم (أداء أقوى وتبريد حقيقي) — انتظر دقائق واضغط إعادة الفحص للتحديث!",
-  "betaLockMessageEn": "v1.8.0 major performance & cooling update is being uploaded — wait a few minutes and tap Re-check!"
+  "betaLockMessageAr": "يتوفر تحديث إجباري جديد (v1.8.0) بأداء أقوى وتبريد حقيقي للموبايل — اضغط تحديث للنسخة الجديدة الآن!",
+  "betaLockMessageEn": "A mandatory update (v1.8.0) with faster responsiveness and cooler gameplay is ready — tap Update now!"
 }
