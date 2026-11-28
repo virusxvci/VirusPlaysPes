@@ -1,12 +1,13 @@
 {
-  "versionCode": 12,
-  "versionName": "1.8.2",
-  "apkUrl": "https://github.com/virusxvci/VirusPlaysPes/releases/download/v1.8.2/VirusPlaysPes-v1.8.2-release.apk",
-  "sha256": "d9b73b3f7d23d52fe24a5b52b6a18f6884c12d8829bf3a3fc6aa9bf4db87f05c",
-  "notesAr": "إصدار VirusPlaysPes v1.8.2: دليل قفل الخط الذكي لأجهزة سامسونج (LTE/3G/2G) وباقي الأجهزة (LTE only)، وتحسين تثبيت الشبكة لأجهزة الشريحتين (Dual SIM) مع Shizuku.",
-  "notesEn": "VirusPlaysPes v1.8.2: OEM-smart Line Lock guide for Samsung One UI (LTE/3G/2G) and other devices (LTE only), plus Dual-SIM Shizuku network lock support.",
+  "versionCode": 13,
+  "versionName": "2.0.0",
+  "apkUrl": "https://github.com/virusxvci/VirusPlaysPes/releases/download/v2.0.0/VirusPlaysPes-v2.0.0-release.apk",
+  "sha256": "df276f4438b586b1db7ad364b40370999c9ede6239f333f7440a4f8be0445ce4",
+  "notesAr": "إصدار VirusPlaysPes v2.0.0 الجديد كلياً: واجهة PS2 Monolith بتأثير 3D Parallax حقيقي مع حركة الموبايل، تصميم Obsidian + eFootball Volt احترافي بدون أي إيموجي، وإصلاح عرض رقم النسخة.",
+  "notesEn": "VirusPlaysPes v2.0.0 Public Release: All-new PS2 Monolith 3D Parallax UI with hardware tilt depth, studio Obsidian + eFootball Volt design (zero emojis), and dynamic version display.",
   "betaActive": true,
-  "minVersionCode": 12,
-  "betaLockMessageAr": "يتوفر تحديث إجباري جديد (v1.8.2) بتحسين دليل قفل الخط لأجهزة سامسونج ودعم الشريحتين — اضغط تحديث الآن!",
-  "betaLockMessageEn": "A mandatory update (v1.8.2) with Samsung Line Lock guide and Dual-SIM support is ready — tap Update now!"
+  "minVersionCode": 13,
+  "blockedIds": [],
+  "betaLockMessageAr": "الإصدار الرسمي الجديد VirusPlaysPes v2.0.0 متاح الآن بتصميم PS2 3D Parallax الجديد كلياً — اضغط تحديث الآن!",
+  "betaLockMessageEn": "VirusPlaysPes v2.0.0 with the all-new PS2 3D Parallax design is live — tap Update now!"
 }
