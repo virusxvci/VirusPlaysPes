@@ -1,12 +1,12 @@
 {
-  "versionCode": 11,
-  "versionName": "1.8.1",
-  "apkUrl": "https://github.com/virusxvci/VirusPlaysPes/releases/download/v1.8.1/VirusPlaysPes-v1.8.1-release.apk",
-  "sha256": "61ce91901cd067880eff99dd553768a6fe1ca19fee2cecad6bd0d5aafa29d3f8",
-  "notesAr": "إصدار VirusPlaysPes v1.8.1: ميزة قفل استقرار الخط متاحة الآن للجميع بدون Shizuku بدليل عربي سهل بخطوتين + تذكير تلقائي بعد الماتش لاسترجاع المكالمات، مع استمرار القفل بضغطة واحدة لمستخدمي Shizuku.",
-  "notesEn": "VirusPlaysPes v1.8.1: Line Stability Lock now available for everyone without Shizuku via a 2-step guided card + automatic post-match call-safety reminder, while keeping 1-tap auto-lock for Shizuku users.",
+  "versionCode": 12,
+  "versionName": "1.8.2",
+  "apkUrl": "https://github.com/virusxvci/VirusPlaysPes/releases/download/v1.8.2/VirusPlaysPes-v1.8.2-release.apk",
+  "sha256": "d9b73b3f7d23d52fe24a5b52b6a18f6884c12d8829bf3a3fc6aa9bf4db87f05c",
+  "notesAr": "إصدار VirusPlaysPes v1.8.2: دليل قفل الخط الذكي لأجهزة سامسونج (LTE/3G/2G) وباقي الأجهزة (LTE only)، وتحسين تثبيت الشبكة لأجهزة الشريحتين (Dual SIM) مع Shizuku.",
+  "notesEn": "VirusPlaysPes v1.8.2: OEM-smart Line Lock guide for Samsung One UI (LTE/3G/2G) and other devices (LTE only), plus Dual-SIM Shizuku network lock support.",
   "betaActive": true,
-  "minVersionCode": 11,
-  "betaLockMessageAr": "يتوفر تحديث إجباري جديد (v1.8.1) بميزة قفل استقرار الخط للجميع بدون Shizuku + تذكير استرجاع المكالمات — اضغط تحديث الآن!",
-  "betaLockMessageEn": "A mandatory update (v1.8.1) with Line Stability Lock for all users (no Shizuku required) + call-safety reminder is ready — tap Update now!"
+  "minVersionCode": 12,
+  "betaLockMessageAr": "يتوفر تحديث إجباري جديد (v1.8.2) بتحسين دليل قفل الخط لأجهزة سامسونج ودعم الشريحتين — اضغط تحديث الآن!",
+  "betaLockMessageEn": "A mandatory update (v1.8.2) with Samsung Line Lock guide and Dual-SIM support is ready — tap Update now!"
 }
