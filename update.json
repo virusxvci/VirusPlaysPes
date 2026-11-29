@@ -1,14 +1,14 @@
 {
-  "versionCode": 17,
-  "versionName": "2.2.1",
-  "apkUrl": "https://github.com/virusxvci/VirusPlaysPes/releases/download/v2.2.1/VirusPlaysPes-v2.2.1-release.apk",
-  "sha256": "1559966b3c69d5d1234217081db6d0df88061c48f4955894d81d94402ba3c771",
-  "notesAr": "تحديث VirusPlaysPes v2.2.1: تحسين تناسق الواجهة، زر لغة واضح، وتوجيه مباشر لاختيار الشبكة الأنسب لخطك.",
-  "notesEn": "VirusPlaysPes v2.2.1: Refined interface balance, clear language switch, and direct single-option network lock guidance.",
+  "versionCode": 18,
+  "versionName": "2.2.2",
+  "apkUrl": "https://github.com/virusxvci/VirusPlaysPes/releases/download/v2.2.2/VirusPlaysPes-v2.2.2-release.apk",
+  "sha256": "1f3e48f7b9832224373544ac93ee2897e3eb4aabc1d6747600025f53b5cd2f49",
+  "notesAr": "تحديث VirusPlaysPes v2.2.2: توصية ذكية موحدة لاختيار الشبكة الأنسب لخطك على جميع الأجهزة مع إرشاد مباشر بالأسهم.",
+  "notesEn": "VirusPlaysPes v2.2.2: Unified single-option network lock recommendation across all devices with direct arrow guidance.",
   "betaActive": true,
-  "minVersionCode": 17,
+  "minVersionCode": 18,
   "blockedIds": [],
-  "betaLockMessageAr": "يتوفر تحديث جديد VirusPlaysPes v2.2.1 — اضغط تحديث الآن!",
-  "betaLockMessageEn": "VirusPlaysPes v2.2.1 is available — tap Update now!",
+  "betaLockMessageAr": "يتوفر تحديث جديد VirusPlaysPes v2.2.2 — اضغط تحديث الآن!",
+  "betaLockMessageEn": "VirusPlaysPes v2.2.2 is available — tap Update now!",
   "broadcast": null
 }
