@@ -1,13 +1,13 @@
 {
-  "versionCode": 13,
-  "versionName": "2.0.0",
-  "apkUrl": "https://github.com/virusxvci/VirusPlaysPes/releases/download/v2.0.0/VirusPlaysPes-v2.0.0-release.apk",
-  "sha256": "df276f4438b586b1db7ad364b40370999c9ede6239f333f7440a4f8be0445ce4",
-  "notesAr": "إصدار VirusPlaysPes v2.0.0 الجديد كلياً: واجهة PS2 Monolith بتأثير 3D Parallax حقيقي مع حركة الموبايل، تصميم Obsidian + eFootball Volt احترافي بدون أي إيموجي، وإصلاح عرض رقم النسخة.",
-  "notesEn": "VirusPlaysPes v2.0.0 Public Release: All-new PS2 Monolith 3D Parallax UI with hardware tilt depth, studio Obsidian + eFootball Volt design (zero emojis), and dynamic version display.",
+  "versionCode": 14,
+  "versionName": "2.1.0",
+  "apkUrl": "https://github.com/virusxvci/VirusPlaysPes/releases/download/v2.1.0/VirusPlaysPes-v2.1.0-release.apk",
+  "sha256": "bcbae2a84de0d08e5d780f4994dba8a9a44960880343ef64885514d989726597",
+  "notesAr": "إصدار VirusPlaysPes v2.1.0: تصميم Neon UI الجديد كلياً مع بورتال PS2 3D Parallax، شعار متحرك، أيقونات حية، ومقياس جودة واستقرار الشبكة الكامل.",
+  "notesEn": "VirusPlaysPes v2.1.0: All-new Figma Neon UI with PS2 3D Parallax portal, animated header, live telemetry icons, and full Network Stability Meter.",
   "betaActive": true,
-  "minVersionCode": 13,
+  "minVersionCode": 14,
   "blockedIds": [],
-  "betaLockMessageAr": "الإصدار الرسمي الجديد VirusPlaysPes v2.0.0 متاح الآن بتصميم PS2 3D Parallax الجديد كلياً — اضغط تحديث الآن!",
-  "betaLockMessageEn": "VirusPlaysPes v2.0.0 with the all-new PS2 3D Parallax design is live — tap Update now!"
+  "betaLockMessageAr": "تحديث VirusPlaysPes v2.1.0 متاح الآن بالتصميم الجديد كلياً وبورتال PS2 3D — اضغط تحديث الآن!",
+  "betaLockMessageEn": "VirusPlaysPes v2.1.0 with the all-new Neon + PS2 3D design is live — tap Update now!"
 }
