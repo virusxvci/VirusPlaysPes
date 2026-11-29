@@ -1,14 +1,21 @@
 {
-  "versionCode": 18,
-  "versionName": "2.2.2",
-  "apkUrl": "https://github.com/virusxvci/VirusPlaysPes/releases/download/v2.2.2/VirusPlaysPes-v2.2.2-release.apk",
-  "sha256": "1f3e48f7b9832224373544ac93ee2897e3eb4aabc1d6747600025f53b5cd2f49",
-  "notesAr": "تحديث VirusPlaysPes v2.2.2: توصية ذكية موحدة لاختيار الشبكة الأنسب لخطك على جميع الأجهزة مع إرشاد مباشر بالأسهم.",
-  "notesEn": "VirusPlaysPes v2.2.2: Unified single-option network lock recommendation across all devices with direct arrow guidance.",
-  "betaActive": true,
-  "minVersionCode": 18,
-  "blockedIds": [],
-  "betaLockMessageAr": "يتوفر تحديث جديد VirusPlaysPes v2.2.2 — اضغط تحديث الآن!",
-  "betaLockMessageEn": "VirusPlaysPes v2.2.2 is available — tap Update now!",
-  "broadcast": null
+    "versionCode":  18,
+    "versionName":  "2.2.2",
+    "apkUrl":  "https://github.com/virusxvci/VirusPlaysPes/releases/download/v2.2.2/VirusPlaysPes-v2.2.2-release.apk",
+    "sha256":  "1f3e48f7b9832224373544ac93ee2897e3eb4aabc1d6747600025f53b5cd2f49",
+    "notesAr":  "تحديث VirusPlaysPes v2.2.2: توصية ذكية موحدة لاختيار الشبكة الأنسب لخطك على جميع الأجهزة مع إرشاد مباشر بالأسهم.",
+    "notesEn":  "VirusPlaysPes v2.2.2: Unified single-option network lock recommendation across all devices with direct arrow guidance.",
+    "betaActive":  true,
+    "minVersionCode":  18,
+    "blockedIds":  [
+
+                   ],
+    "betaLockMessageAr":  "يتوفر تحديث جديد VirusPlaysPes v2.2.2 — اضغط تحديث الآن!",
+    "betaLockMessageEn":  "VirusPlaysPes v2.2.2 is available — tap Update now!",
+    "broadcast":  {
+                      "id":  "welcome-yehia-beshir-1",
+                      "title":  "أهلاً بكم — تحية لزوار القدير يحيى بشير",
+                      "body":  "أهلاً ومرحباً بجميع زوار القدير يحيى بشير في VirusPlaysPes! نتمنى لكم ماتشات سلسة ومستقرة بدون تقطيع.\n\nصفحة يحيى بشير على فيسبوك:\nhttps://www.facebook.com/yehiabeshir725",
+                      "imageUrl":  "https://github.com/virusxvci/VirusPlaysPes/releases/download/v2.2.2/welcome_yehia.jpg"
+                  }
 }
