@@ -1,13 +1,13 @@
 {
-  "versionCode": 15,
-  "versionName": "2.1.1",
-  "apkUrl": "https://github.com/virusxvci/VirusPlaysPes/releases/download/v2.1.1/VirusPlaysPes-v2.1.1-release.apk",
-  "sha256": "5281dbec0ce372c5e8ae5fc160491b5e133138e3f6b895d422e216264763bb8e",
-  "notesAr": "إصدار VirusPlaysPes v2.1.1: خط Cairo الرياضي الجديد بظلال نيون احترافية، بورتال PS2 3D Parallax، شعار متحرك، أيقونات حية، ومقياس جودة الشبكة الكامل.",
-  "notesEn": "VirusPlaysPes v2.1.1: New Cairo bold esports font with crisp neon depth shadows, PS2 3D Parallax portal, animated header, live icons, and full Network Stability Meter.",
-  "betaActive": true,
-  "minVersionCode": 15,
+  "versionCode": 999,
+  "versionName": "CLOSED",
+  "apkUrl": "",
+  "sha256": "",
+  "notesAr": "تم إيقاف النسخ التجريبية — انتظر الإطلاق الرسمي الجديد قريباً!",
+  "notesEn": "Beta versions have been closed — stay tuned for the official public release!",
+  "betaActive": false,
+  "minVersionCode": 999,
   "blockedIds": [],
-  "betaLockMessageAr": "تحديث VirusPlaysPes v2.1.1 متاح الآن بخط Cairo الجديد والظلال وبورتال PS2 3D — اضغط تحديث الآن!",
-  "betaLockMessageEn": "VirusPlaysPes v2.1.1 with the new Cairo font, neon shadows, and PS2 3D design is live — tap Update now!"
+  "betaLockMessageAr": "تم إيقاف هذه النسخة التجريبية نهائياً — ترقبوا الإطلاق الرسمي قريباً!",
+  "betaLockMessageEn": "This beta version has been permanently closed — official release coming soon!"
 }
