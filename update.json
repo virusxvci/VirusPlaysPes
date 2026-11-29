@@ -1,19 +1,14 @@
 {
-  "versionCode": 16,
-  "versionName": "2.2.0",
-  "apkUrl": "https://github.com/virusxvci/VirusPlaysPes/releases/download/v2.2.0/VirusPlaysPes-v2.2.0-release.apk",
-  "sha256": "56fb7b9735d6fac4c5ea10204556f0ba38009638221d997e869d53be8053fcf3",
-  "notesAr": "الإصدار الرسمي VirusPlaysPes v2.2.0: تصميم Neon + بورتال PS2 3D Parallax، خط Cairo بظلال نيون، دليل قفل الخط الذكي العائم حسب خطك بدون أذونات مخيفة، وحماية متقدمة ضد التعديل.",
-  "notesEn": "VirusPlaysPes v2.2.0 Official Release: Neon UI + PS2 3D Parallax portal, Cairo typography with neon shadows, zero-permission smart Heads-Up Line Lock guide, and hardened anti-tamper protection.",
+  "versionCode": 17,
+  "versionName": "2.2.1",
+  "apkUrl": "https://github.com/virusxvci/VirusPlaysPes/releases/download/v2.2.1/VirusPlaysPes-v2.2.1-release.apk",
+  "sha256": "1559966b3c69d5d1234217081db6d0df88061c48f4955894d81d94402ba3c771",
+  "notesAr": "تحديث VirusPlaysPes v2.2.1: تحسين تناسق الواجهة، زر لغة واضح، وتوجيه مباشر لاختيار الشبكة الأنسب لخطك.",
+  "notesEn": "VirusPlaysPes v2.2.1: Refined interface balance, clear language switch, and direct single-option network lock guidance.",
   "betaActive": true,
-  "minVersionCode": 16,
+  "minVersionCode": 17,
   "blockedIds": [],
-  "betaLockMessageAr": "الإصدار الرسمي الجديد VirusPlaysPes v2.2.0 متاح الآن — اضغط تحديث للانتقال للنسخة الرسمية!",
-  "betaLockMessageEn": "VirusPlaysPes v2.2.0 Official Release is now live — tap Update to upgrade!",
-  "broadcast": {
-    "id": "v220-public-launch",
-    "title": "أهلاً بك في VirusPlaysPes v2.2.0 الرسمي",
-    "body": "الإصدار الرسمي الجديد جاهز: تصميم PS2 3D Parallax، أيقونات حية، ودليل قفل الخط الذكي المخصص لخطك تلقائياً!",
-    "imageUrl": ""
-  }
+  "betaLockMessageAr": "يتوفر تحديث جديد VirusPlaysPes v2.2.1 — اضغط تحديث الآن!",
+  "betaLockMessageEn": "VirusPlaysPes v2.2.1 is available — tap Update now!",
+  "broadcast": null
 }
