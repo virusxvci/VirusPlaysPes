@@ -2,18 +2,20 @@
     "versionCode":  20,
     "versionName":  "2.3.0",
     "betaActive":  true,
-    "minVersionCode":  18,
+    "minVersionCode":  20,
+    "betaLockMessageAr":  "تحديث v2.3.0 متاح ومطلوب الآن — تحسينات قوية لثبات الماتشات وخاصة لـ 4G. اضغط تحديث الآن!",
+    "betaLockMessageEn":  "Update v2.3.0 is required now — major 4G match stability improvements. Tap Update Now!",
     "apkUrl":  "https://github.com/virusxvci/VirusPlaysPes/releases/download/v2.3.0/VirusPlaysPes-v2.3.0-release.apk",
     "sha256":  "a2564272c49f106533aba4de787d163d03ea996a3fc76bffb5c729c2c6eadf96",
-    "notesAr":  "تحديث v2.3.0 المركز على 4G: تعزيز ثبات الاتصال أثناء توقفات الماتش + أنيميشن ملفت لزرار قفل الخط + تنبيه ذكي قبل فتح eFootball + تنبيه تلقائي للتحويل من Wi-Fi لـ 4G/5G + أزرار مباشرة في الإشعارات.",
-    "notesEn":  "v2.3.0 4G Turbo \u0026 Smart UI: Enhanced 4G stability during match pauses, eye-catching Line Lock button animation, smart pre-launch eFootball reminder, auto Wi-Fi alert, and clickable action buttons in notifications.",
+    "notesAr":  "تحديث v2.3.0 مهم — تحسينات قوية لثبات الماتشات وخاصة شبكات 4G / 4.5G.",
+    "notesEn":  "Important v2.3.0 update — major 4G / 4.5G match stability improvements.",
     "blockedIds":  [
 
                    ],
     "broadcast":  {
-                      "id":  "v230-4g-live-launch-v2",
-                      "title":  "تحديث v2.3.0 نزل — ثبات أسطوري لـ 4G!",
-                      "body":  "التحديث الجديد متاح الآن! تحسين خاص لشبكات 4G و 4.5G لمنع التقطيع أثناء الماتش، مع أنيميشن ملفت لزرار قفل الخط وتنبيه ذكي قبل فتح eFootball. حدّث الآن وتابع صفحتنا الرسمية!",
+                      "id":  "v230-4g-force-update-v3",
+                      "title":  "تحديث v2.3.0 نزل دلوقتي!",
+                      "body":  "تحديث مهم جداً خصوصاً للاعبين الـ 4G — حدّث التطبيق الآن وجرّب الفرق بنفسك!",
                       "imageUrl":  "https://github.com/virusxvci/VirusPlaysPes/releases/download/v2.2.2/data_only_banner.jpg",
                       "actionUrl":  "https://www.facebook.com/profile.php?id=61595723615802",
                       "actionLabel":  "صفحتنا على فيسبوك"
