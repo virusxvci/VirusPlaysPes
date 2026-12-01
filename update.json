@@ -13,11 +13,11 @@
 
                    ],
     "broadcast":  {
-                      "id":  "v230-4g-force-update-v3",
-                      "title":  "تحديث v2.3.0 نزل دلوقتي!",
-                      "body":  "تحديث مهم جداً خصوصاً للاعبين الـ 4G — حدّث التطبيق الآن وجرّب الفرق بنفسك!",
-                      "imageUrl":  "https://github.com/virusxvci/VirusPlaysPes/releases/download/v2.2.2/data_only_banner.jpg",
-                      "actionUrl":  "https://www.facebook.com/profile.php?id=61595723615802",
-                      "actionLabel":  "صفحتنا على فيسبوك"
+                      "id":  "welcome-eldok-fans-v1",
+                      "title":  "تحية كبيرة لكل اللي جاي من عند الدوك!",
+                      "body":  "أهلاً بكل متابعين الدوك الغاليين في VirusPlaysPes! نورتونا يا رجالة — جربوا التحديث الجديد v2.3.0 واستمتعوا بأعلى ثبات في ماتشات eFootball!",
+                      "imageUrl":  "https://github.com/virusxvci/VirusPlaysPes/releases/download/v2.3.0/welcome_dok_yehia.jpg",
+                      "actionUrl":  "https://www.facebook.com/share/r/1KwC77MeaA/",
+                      "actionLabel":  "صفحة الدوك على فيسبوك"
                   }
 }
