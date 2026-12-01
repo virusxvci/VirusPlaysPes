@@ -13,11 +13,11 @@
 
                    ],
     "broadcast":  {
-                      "id":  "welcome-eldok-fans-v1",
-                      "title":  "تحية كبيرة لكل اللي جاي من عند الدوك!",
-                      "body":  "أهلاً بكل متابعين الدوك الغاليين في VirusPlaysPes! نورتونا يا رجالة — جربوا التحديث الجديد v2.3.0 واستمتعوا بأعلى ثبات في ماتشات eFootball!",
-                      "imageUrl":  "https://github.com/virusxvci/VirusPlaysPes/releases/download/v2.3.0/welcome_dok_yehia.jpg",
-                      "actionUrl":  "https://www.facebook.com/share/r/1KwC77MeaA/",
-                      "actionLabel":  "صفحة الدوك على فيسبوك"
+                      "id":  "panda-efootball-partner-v1",
+                      "title":  "شراكة رسمية: VirusPlaysPes × Panda Efootball!",
+                      "body":  "يسعدنا نعلن إن Panda Efootball بقى شريك رسمي لينا! دوس متابعة لصفحتهم الرسمية على فيسبوك لأقوى محتوى وبطولات وأخبار eFootball!",
+                      "imageUrl":  "https://github.com/virusxvci/VirusPlaysPes/releases/download/v2.3.0/panda_efootball_partner.jpg",
+                      "actionUrl":  "https://www.facebook.com/profile.php?id=61585415145512",
+                      "actionLabel":  "تابع Panda Efootball"
                   }
 }
