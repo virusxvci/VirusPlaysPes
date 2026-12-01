@@ -1,8 +1,10 @@
 {
     "versionCode":  20,
     "versionName":  "2.3.0",
-    "minVersionCode":  20,
-    "downloadUrl":  "https://github.com/virusxvci/VirusPlaysPes/releases/download/v2.3.0/VirusPlaysPes-v2.3.0-release.apk",
+    "betaActive":  true,
+    "minVersionCode":  18,
+    "apkUrl":  "https://github.com/virusxvci/VirusPlaysPes/releases/download/v2.3.0/VirusPlaysPes-v2.3.0-release.apk",
+    "sha256":  "a2564272c49f106533aba4de787d163d03ea996a3fc76bffb5c729c2c6eadf96",
     "notesAr":  "تحديث v2.3.0 المركز على 4G: تعزيز ثبات الاتصال أثناء توقفات الماتش + أنيميشن ملفت لزرار قفل الخط + تنبيه ذكي قبل فتح eFootball + تنبيه تلقائي للتحويل من Wi-Fi لـ 4G/5G + أزرار مباشرة في الإشعارات.",
     "notesEn":  "v2.3.0 4G Turbo \u0026 Smart UI: Enhanced 4G stability during match pauses, eye-catching Line Lock button animation, smart pre-launch eFootball reminder, auto Wi-Fi alert, and clickable action buttons in notifications.",
     "blockedIds":  [
