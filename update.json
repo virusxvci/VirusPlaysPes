@@ -13,9 +13,9 @@
     "betaLockMessageAr":  "يتوفر تحديث جديد VirusPlaysPes v2.2.2 — اضغط تحديث الآن!",
     "betaLockMessageEn":  "VirusPlaysPes v2.2.2 is available — tap Update now!",
     "broadcast":  {
-                      "id":  "data-linelock-tip-v2",
-                      "title":  "تنبيه مهم قبل الماتش",
-                      "body":  "VirusPlaysPes مخصص للداتا (4G / 5G) فقط — مش للـ Wi-Fi!\nوعشان تحس بالفرق الحقيقي في خفة الماتش وسرعة الاستجابة:\nشغّل الداتا ← شغّل الحماية ← دوس (قفل الخط) ← افتح eFootball.\nجرّبها بالترتيب ده واحكم بنفسك!",
-                      "imageUrl":  "https://github.com/virusxvci/VirusPlaysPes/releases/download/v2.2.2/data_only_banner.jpg"
+                      "id":  "coming-soon-playstore-v1",
+                      "title":  "قريباً رسمياً على Google Play!",
+                      "body":  "النسخة الرسمية الأصلية من VirusPlays قادمة قريباً جداً على متجر Google Play Store!\nانتبه لأي نسخ مقلّدة، وتابع صفحتنا الرسمية عشان يوصلك رابط المتجر فور الإطلاق.",
+                      "imageUrl":  "https://github.com/virusxvci/VirusPlaysPes/releases/download/v2.2.2/coming_soon_playstore.jpg"
                   }
 }
