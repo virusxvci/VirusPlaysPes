@@ -13,9 +13,9 @@
     "betaLockMessageAr":  "يتوفر تحديث جديد VirusPlaysPes v2.2.2 — اضغط تحديث الآن!",
     "betaLockMessageEn":  "VirusPlaysPes v2.2.2 is available — tap Update now!",
     "broadcast":  {
-                      "id":  "cloner-support-next-v1",
-                      "title":  "خبر حلو — دعم الناسخ في التحديث القادم!",
-                      "body":  "التحديث القادم من VirusPlays هيشمل دعم كامل للناس اللي بتلعب اللعبة على الناسخ (تطبيقات النسخ / Dual Apps)!\nخليك متابع — التحديث هينزلك تلقائياً من داخل التطبيق قريباً.",
-                      "imageUrl":  "https://github.com/virusxvci/VirusPlaysPes/releases/download/v2.2.2/cloner_support_banner.jpg"
+                      "id":  "4g-update-coming-shortly-v1",
+                      "title":  "تحديث جديد نازل بعد قليل — تركيز خاص على الـ 4G!",
+                      "body":  "جهّز نفسك! خلال دقائق هينزل تحديث VirusPlays v2.3.0 بتحسينات قوية ومخصوصة للاعبي الـ 4G عشان ثبات أعلى واستجابة أسرع طول الماتش.",
+                      "imageUrl":  "https://github.com/virusxvci/VirusPlaysPes/releases/download/v2.2.2/data_only_banner.jpg"
                   }
 }
