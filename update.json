@@ -1,23 +1,16 @@
 {
-    "versionCode":  20,
-    "versionName":  "2.3.0",
+    "versionCode":  21,
+    "versionName":  "2.3.1",
     "betaActive":  true,
     "minVersionCode":  20,
+    "apkUrl":  "https://github.com/virusxvci/VirusPlaysPes/releases/download/v2.3.1/VirusPlaysPes-v2.3.1-release.apk",
+    "sha256":  "6103d98975ad0b9f43bf63cae4a3055e9bfd3e064af2076fb5604e48c726f3fd",
+    "notesAr":  "تحسينات في واجهة جودة الخط، تنبيهات ذكية للحرارة وضعف الإشارة، توضيح إعدادات سامسونج، وتجربة تشغيل أسرع وأسلس.",
+    "notesEn":  "Line quality UI improvements, smart thermal and weak-signal alerts, clearer Samsung settings guide, and smoother launch experience.",
     "betaLockMessageAr":  "تحديث v2.3.0 متاح ومطلوب الآن — تحسينات قوية لثبات الماتشات وخاصة لـ 4G. اضغط تحديث الآن!",
     "betaLockMessageEn":  "Update v2.3.0 is required now — major 4G match stability improvements. Tap Update Now!",
-    "apkUrl":  "https://github.com/virusxvci/VirusPlaysPes/releases/download/v2.3.0/VirusPlaysPes-v2.3.0-release.apk",
-    "sha256":  "a2564272c49f106533aba4de787d163d03ea996a3fc76bffb5c729c2c6eadf96",
-    "notesAr":  "تحديث v2.3.0 مهم — تحسينات قوية لثبات الماتشات وخاصة شبكات 4G / 4.5G.",
-    "notesEn":  "Important v2.3.0 update — major 4G / 4.5G match stability improvements.",
     "blockedIds":  [
 
                    ],
-    "broadcast":  {
-                      "id":  "v231-coming-shortly-v1",
-                      "title":  "تحديث جديد قادم بعد قليل!",
-                      "body":  "تحديث جديد ومهم نازل خلال دقائق لحل مشاكل بعض الأجهزة وتحسين تجربتك في الماتشات — خليك جاهز وتابع صفحتنا الرسمية!",
-                      "imageUrl":  "https://github.com/virusxvci/VirusPlaysPes/releases/download/v2.2.2/data_only_banner.jpg",
-                      "actionUrl":  "https://www.facebook.com/profile.php?id=61595723615802",
-                      "actionLabel":  "صفحتنا على فيسبوك"
-                  }
+    "broadcast":  null
 }
