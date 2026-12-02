@@ -7,8 +7,8 @@
     "sha256":  "6103d98975ad0b9f43bf63cae4a3055e9bfd3e064af2076fb5604e48c726f3fd",
     "notesAr":  "تحديث مهم ومطلوب للاستمرار. يرجى التحديث الآن إلى الإصدار 2.3.1.",
     "notesEn":  "Important update required to continue. Please update now to v2.3.1.",
-    "betaLockMessageAr":  "تحديث v2.3.0 متاح ومطلوب الآن — تحسينات قوية لثبات الماتشات وخاصة لـ 4G. اضغط تحديث الآن!",
-    "betaLockMessageEn":  "Update v2.3.0 is required now — major 4G match stability improvements. Tap Update Now!",
+    "betaLockMessageAr":  "تم إيقاف النسخ القديمة. تحديث v2.3.1 متاح ومطلوب الآن للاستمرار — اضغط تحديث الآن!",
+    "betaLockMessageEn":  "Older versions are no longer supported. Update v2.3.1 is required to continue — tap Update Now!",
     "blockedIds":  [
 
                    ],
