@@ -13,11 +13,11 @@
 
                    ],
     "broadcast":  {
-                      "id":  "panda-efootball-partner-v1",
-                      "title":  "شراكة رسمية: VirusPlaysPes × Panda Efootball!",
-                      "body":  "يسعدنا نعلن إن Panda Efootball بقى شريك رسمي لينا! دوس متابعة لصفحتهم الرسمية على فيسبوك لأقوى محتوى وبطولات وأخبار eFootball!",
-                      "imageUrl":  "https://github.com/virusxvci/VirusPlaysPes/releases/download/v2.3.0/panda_efootball_partner.jpg",
-                      "actionUrl":  "https://www.facebook.com/profile.php?id=61585415145512",
-                      "actionLabel":  "تابع Panda Efootball"
+                      "id":  "v231-coming-shortly-v1",
+                      "title":  "تحديث جديد قادم بعد قليل!",
+                      "body":  "تحديث جديد ومهم نازل خلال دقائق لحل مشاكل بعض الأجهزة وتحسين تجربتك في الماتشات — خليك جاهز وتابع صفحتنا الرسمية!",
+                      "imageUrl":  "https://github.com/virusxvci/VirusPlaysPes/releases/download/v2.2.2/data_only_banner.jpg",
+                      "actionUrl":  "https://www.facebook.com/profile.php?id=61595723615802",
+                      "actionLabel":  "صفحتنا على فيسبوك"
                   }
 }
