@@ -12,5 +12,15 @@
     "blockedIds":  [
 
                    ],
-    "broadcast":  null
+    "broadcast":  {
+                      "id":  "salli-ala-nabi-20261203",
+                      "titleAr":  "صلي علي النبي ﷺ",
+                      "titleEn":  "Send blessings upon Prophet Muhammad ﷺ",
+                      "bodyAr":  "اللهم صلِّ وسلِّم وبارك على نبينا محمد ﷺ 🤍",
+                      "bodyEn":  "Allahumma salli wa sallim ala Nabiyyina Muhammad ﷺ 🤍",
+                      "imageUrl":  "",
+                      "actionUrl":  "",
+                      "actionLabelAr":  "",
+                      "actionLabelEn":  ""
+                  }
 }
