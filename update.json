@@ -12,5 +12,15 @@
     "blockedIds":  [
 
                    ],
-    "broadcast":  null
+    "broadcast":  {
+                      "id":  "v233-coming-soon-v1",
+                      "titleAr":  "تحديث جديد قادم بعد قليل!",
+                      "titleEn":  "New Update Coming Shortly!",
+                      "bodyAr":  "جهّز نفسك — تحديث v2.3.3 نازل خلال دقائق بتحسينات مهمة جداً لتجربة لعبك.",
+                      "bodyEn":  "Get ready — update v2.3.3 is dropping in a few minutes with important improvements for your gameplay.",
+                      "imageUrl":  "",
+                      "actionUrl":  "https://t.me/Virusplayspes/16",
+                      "actionLabelAr":  "تابع قناة التليجرام",
+                      "actionLabelEn":  "Join Telegram Channel"
+                  }
 }
