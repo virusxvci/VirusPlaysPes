@@ -1,26 +1,16 @@
 {
-    "versionCode":  22,
-    "versionName":  "2.3.2",
+    "versionCode":  23,
+    "versionName":  "2.3.3",
     "betaActive":  true,
-    "minVersionCode":  22,
-    "apkUrl":  "https://github.com/virusxvci/VirusPlaysPes/releases/download/v2.3.2/VirusPlaysPes-v2.3.2-release.apk",
-    "sha256":  "b0d62c94b5d3fdf2f974a9f4636fbc1db36f525c1ab934c4f509e00f185b7c5b",
-    "notesAr":  "تحديث مهم ومطلوب للاستمرار. يرجى التحديث الآن إلى الإصدار 2.3.2.",
-    "notesEn":  "Important update required to continue. Please update now to v2.3.2.",
-    "betaLockMessageAr":  "تم إيقاف النسخ القديمة. تحديث v2.3.2 متاح ومطلوب الآن — اضغط تحديث الآن!",
-    "betaLockMessageEn":  "Older versions are no longer supported. Update v2.3.2 is required now — tap Update Now!",
+    "minVersionCode":  23,
+    "apkUrl":  "https://github.com/virusxvci/VirusPlaysPes/releases/download/v2.3.3/VirusPlaysPes-v2.3.3-release.apk",
+    "sha256":  "d39237c867fc547f962dba36f850b23d30f1e92d6cad2c57dbbc22f44719f4ae",
+    "notesAr":  "تحديث v2.3.3: دعم Discord أثناء اللعب + تفعيل خدمة الموقع (GPS) لقراءة أدق لجودة الخط وأفضل ثبات.",
+    "notesEn":  "Update v2.3.3: Discord support during gameplay + essential Location (GPS) check for accurate signal reading and peak stability.",
+    "betaLockMessageAr":  "تم إيقاف النسخ القديمة. تحديث v2.3.3 متاح ومطلوب الآن — اضغط تحديث الآن!",
+    "betaLockMessageEn":  "Older versions are no longer supported. Update v2.3.3 is required now — tap Update Now!",
     "blockedIds":  [
 
                    ],
-    "broadcast":  {
-                      "id":  "v233-coming-soon-v1",
-                      "titleAr":  "تحديث جديد قادم بعد قليل!",
-                      "titleEn":  "New Update Coming Shortly!",
-                      "bodyAr":  "جهّز نفسك — تحديث v2.3.3 نازل خلال دقائق بتحسينات مهمة جداً لتجربة لعبك.",
-                      "bodyEn":  "Get ready — update v2.3.3 is dropping in a few minutes with important improvements for your gameplay.",
-                      "imageUrl":  "",
-                      "actionUrl":  "https://t.me/Virusplayspes/16",
-                      "actionLabelAr":  "تابع قناة التليجرام",
-                      "actionLabelEn":  "Join Telegram Channel"
-                  }
+    "broadcast":  null
 }
