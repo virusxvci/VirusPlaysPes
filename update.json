@@ -11,9 +11,9 @@
   "betaLockMessageEn": "Older versions are no longer supported. Update v2.3.4 is required now — tap Update Now!",
   "blockedIds": [],
   "broadcast": {
-    "id": "v234-release-20261205",
-    "title": "تحديث VirusPlaysPes v2.3.4 متاح الآن",
-    "body": "نزل التحديث الجديد بدعم الـ Wi-Fi التجريبي، دعم تطبيقات الناسخ، التبريد الذكي الشامل، وواجهة جديدة بقياس حي مباشر وتحذيرات استقرار قبل الماتش.",
+    "id": "wifi-close-tip-20261205",
+    "title": "تنبيه مهم لبتوع الـ Wi-Fi",
+    "body": "عشان تاخد أفضل نتيجة وثبات في الماتش، اقعد قريب من الراوتر وإشارتك قوية! متقعدش في آخر الكوكب بإشارة شرطة واحدة وتشتكي من التطبيق.",
     "imageUrl": "https://github.com/virusxvci/VirusPlaysPes/releases/download/v2.3.4/VirusPlaysPes-v2.3.4-poster.jpg",
     "actionUrl": "https://t.me/Virusplayspes/16",
     "actionLabel": "انضم لقناة تليجرام"
