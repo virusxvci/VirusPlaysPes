@@ -5,17 +5,17 @@
   "minVersionCode": 24,
   "apkUrl": "https://github.com/virusxvci/VirusPlaysPes/releases/download/v2.3.4/VirusPlaysPes-v2.3.4-release.apk",
   "sha256": "a4c297bd5c9c955b2f740837f69c8dbf18d8aae5a21217eaf6f5e206bb0de58b",
-  "notesAr": "تحديث v2.3.4: وضع الـ Wi-Fi التجريبي + دعم تطبيقات الناسخ + التبريد الذكي الشامل + واجهة احترافية جديدة بقياس حي ومستمر + تحسين الاستقرار في السعودية (Zain KSA).",
-  "notesEn": "Update v2.3.4: Wi-Fi Beta mode + Cloners support + Universal Smart Auto-Cool + redesigned Pro UI with live stability monitor + improved Saudi Zain KSA routing.",
+  "notesAr": "تحديث v2.3.4: وضع الـ Wi-Fi التجريبي + دعم تطبيقات الناسخ + التبريد الذكي الشامل + واجهة احترافية جديدة بقياس حي ومستمر.",
+  "notesEn": "Update v2.3.4: Wi-Fi Beta mode + Cloners support + Universal Smart Auto-Cool + redesigned Pro UI with live stability monitor.",
   "betaLockMessageAr": "تم إيقاف النسخ القديمة. تحديث v2.3.4 متاح وإلزامي الآن — اضغط تحديث وتثبيت الآن!",
   "betaLockMessageEn": "Older versions are no longer supported. Update v2.3.4 is required now — tap Update Now!",
   "blockedIds": [],
   "broadcast": {
-    "id": "wifi-close-tip-20261205",
-    "title": "تنبيه مهم لبتوع الـ Wi-Fi",
-    "body": "عشان تاخد أفضل نتيجة وثبات في الماتش، اقعد قريب من الراوتر وإشارتك قوية! متقعدش في آخر الكوكب بإشارة شرطة واحدة وتشتكي من التطبيق.",
-    "imageUrl": "https://github.com/virusxvci/VirusPlaysPes/releases/download/v2.3.4/VirusPlaysPes-v2.3.4-poster.jpg",
-    "actionUrl": "https://t.me/Virusplayspes/16",
-    "actionLabel": "انضم لقناة تليجرام"
+    "id": "vieira-review-20261206",
+    "title": "مراجعة فييرا الجديد 107",
+    "body": "سلّوا نفسكم بمراجعة فييرا الجديد على ما ينزل التحديث الجديد v2.3.5 بعد قليل!",
+    "imageUrl": "https://github.com/virusxvci/VirusPlaysPes/releases/download/v2.3.4/vieira_review_poster.jpg",
+    "actionUrl": "https://www.facebook.com/share/r/1F9CKTAbSu/",
+    "actionLabel": "شاهد المراجعة على فيسبوك"
   }
 }
