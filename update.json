@@ -13,14 +13,11 @@
 
                    ],
     "broadcast":  {
-                      "id":  "update-soon-20261204-1750",
-                      "titleAr":  "تحديث بعد قليل",
-                      "titleEn":  "Update coming soon",
-                      "bodyAr":  "تحديث جديد بعد قليل 🔄",
-                      "bodyEn":  "A new update is coming soon 🔄",
-                      "imageUrl":  "",
-                      "actionUrl":  "",
-                      "actionLabelAr":  "",
-                      "actionLabelEn":  ""
+                      "id":  "wifi-beta-soon-20261205",
+                      "title":  "تحديث الـ Wi-Fi التجريبي بعد قليل 📶",
+                      "body":  "جهّز نفسك! خلال قليل هينزل تحديث تجريبي مخصص لتحسين استقرار واستجابة الـ Wi-Fi أثناء اللعب — تابع القناة أول ما ينزل.",
+                      "imageUrl":  "https://github.com/virusxvci/VirusPlaysPes/releases/download/v2.3.3/wifi_beta_poster.jpg",
+                      "actionUrl":  "https://t.me/Virusplayspes/16",
+                      "actionLabel":  "متابعة التحديث على تليجرام"
                   }
 }
