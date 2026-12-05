@@ -1,23 +1,21 @@
 {
-    "versionCode":  23,
-    "versionName":  "2.3.3",
-    "betaActive":  true,
-    "minVersionCode":  23,
-    "apkUrl":  "https://github.com/virusxvci/VirusPlaysPes/releases/download/v2.3.3/VirusPlaysPes-v2.3.3-release.apk",
-    "sha256":  "d39237c867fc547f962dba36f850b23d30f1e92d6cad2c57dbbc22f44719f4ae",
-    "notesAr":  "تحديث v2.3.3: دعم Discord أثناء اللعب + تفعيل خدمة الموقع (GPS) لقراءة أدق لجودة الخط وأفضل ثبات.",
-    "notesEn":  "Update v2.3.3: Discord support during gameplay + essential Location (GPS) check for accurate signal reading and peak stability.",
-    "betaLockMessageAr":  "تم إيقاف النسخ القديمة. تحديث v2.3.3 متاح ومطلوب الآن — اضغط تحديث الآن!",
-    "betaLockMessageEn":  "Older versions are no longer supported. Update v2.3.3 is required now — tap Update Now!",
-    "blockedIds":  [
-
-                   ],
-    "broadcast":  {
-                      "id":  "wifi-beta-soon-20261205",
-                      "title":  "تحديث الـ Wi-Fi التجريبي بعد قليل 📶",
-                      "body":  "جهّز نفسك! خلال قليل هينزل تحديث تجريبي مخصص لتحسين استقرار واستجابة الـ Wi-Fi أثناء اللعب — تابع القناة أول ما ينزل.",
-                      "imageUrl":  "https://github.com/virusxvci/VirusPlaysPes/releases/download/v2.3.3/wifi_beta_poster.jpg",
-                      "actionUrl":  "https://t.me/Virusplayspes/16",
-                      "actionLabel":  "متابعة التحديث على تليجرام"
-                  }
+  "versionCode": 25,
+  "versionName": "2.3.4",
+  "betaActive": true,
+  "minVersionCode": 25,
+  "apkUrl": "https://github.com/virusxvci/VirusPlaysPes/releases/download/v2.3.4/VirusPlaysPes-v2.3.4-release.apk",
+  "sha256": "a4c297bd5c9c955b2f740837f69c8dbf18d8aae5a21217eaf6f5e206bb0de58b",
+  "notesAr": "تحديث v2.3.4: وضع الـ Wi-Fi التجريبي + دعم تطبيقات الناسخ + التبريد الذكي الشامل + واجهة احترافية جديدة بقياس حي ومستمر + تحسين الاستقرار في السعودية (Zain KSA).",
+  "notesEn": "Update v2.3.4: Wi-Fi Beta mode + Cloners support + Universal Smart Auto-Cool + redesigned Pro UI with live stability monitor + improved Saudi Zain KSA routing.",
+  "betaLockMessageAr": "تم إيقاف النسخ القديمة. تحديث v2.3.4 متاح وإلزامي الآن — اضغط تحديث وتثبيت الآن!",
+  "betaLockMessageEn": "Older versions are no longer supported. Update v2.3.4 is required now — tap Update Now!",
+  "blockedIds": [],
+  "broadcast": {
+    "id": "v234-release-20261205",
+    "title": "تحديث VirusPlaysPes v2.3.4 متاح الآن",
+    "body": "نزل التحديث الجديد بدعم الـ Wi-Fi التجريبي، دعم تطبيقات الناسخ، التبريد الذكي الشامل، وواجهة جديدة بقياس حي مباشر وتحذيرات استقرار قبل الماتش.",
+    "imageUrl": "https://github.com/virusxvci/VirusPlaysPes/releases/download/v2.3.4/VirusPlaysPes-v2.3.4-poster.jpg",
+    "actionUrl": "https://t.me/Virusplayspes/16",
+    "actionLabel": "انضم لقناة تليجرام"
+  }
 }
