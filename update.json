@@ -2,7 +2,7 @@
   "versionCode": 25,
   "versionName": "2.3.4",
   "betaActive": true,
-  "minVersionCode": 25,
+  "minVersionCode": 24,
   "apkUrl": "https://github.com/virusxvci/VirusPlaysPes/releases/download/v2.3.4/VirusPlaysPes-v2.3.4-release.apk",
   "sha256": "a4c297bd5c9c955b2f740837f69c8dbf18d8aae5a21217eaf6f5e206bb0de58b",
   "notesAr": "تحديث v2.3.4: وضع الـ Wi-Fi التجريبي + دعم تطبيقات الناسخ + التبريد الذكي الشامل + واجهة احترافية جديدة بقياس حي ومستمر + تحسين الاستقرار في السعودية (Zain KSA).",
