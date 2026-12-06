@@ -1,21 +1,13 @@
 {
-  "versionCode": 26,
-  "versionName": "2.3.5",
+  "versionCode": 27,
+  "versionName": "2.3.6",
   "betaActive": true,
-  "minVersionCode": 26,
-  "apkUrl": "https://github.com/virusxvci/VirusPlaysPes/releases/download/v2.3.5/VirusPlaysPes-v2.3.5-release.apk",
-  "sha256": "685bc1a64b68969167ce251663504d3867a7990dff8254b3b000a9fd06ae69cb",
-  "notesAr": "تحديث v2.3.5: تحسين جذري لثبات الـ Wi-Fi وكشف إشارة الراوتر و 5GHz + منع الفصل التلقائي على HONOR و Xiaomi و vivo + دعم ناسخ Moichcloner + تذبذب أقل وأداء أنظف.",
-  "notesEn": "Update v2.3.5: Major Wi-Fi stability upgrade with live RSSI & 5GHz detection + mid-match disconnect fix for HONOR/Xiaomi/vivo + Moichcloner support + lower jitter.",
-  "betaLockMessageAr": "تحديث v2.3.5 متاح وإلزامي الآن (إصلاحات هامة للـ Wi-Fi والحرارة والنواسخ) — اضغط تحديث وتثبيت الآن!",
-  "betaLockMessageEn": "Update v2.3.5 is available and required now (major Wi-Fi, thermal & cloner fixes) — tap Update Now!",
-  "blockedIds": [],
-  "broadcast": {
-    "id": "vieira-review-20261206",
-    "title": "مراجعة فييرا الجديد 107",
-    "body": "سلّوا نفسكم بمراجعة فييرا الجديد على ما ينزل التحديث الجديد v2.3.5 — والتحديث نزل دلوقتي!",
-    "imageUrl": "https://github.com/virusxvci/VirusPlaysPes/releases/download/v2.3.4/vieira_review_poster.jpg",
-    "actionUrl": "https://www.facebook.com/share/r/1F9CKTAbSu/",
-    "actionLabel": "شاهد المراجعة على فيسبوك"
-  }
+  "minVersionCode": 27,
+  "apkUrl": "https://github.com/virusxvci/VirusPlaysPes/releases/download/v2.3.6/VirusPlaysPes-v2.3.6-release.apk",
+  "sha256": "afdf4934013871e946ceffef3c0794a536786730ca3d3cb0d2468b1c576f669a",
+  "notesAr": "تحديث v2.3.6: إصلاح توقف تنزيل eFootball على 0% + أزرار فورية في الشاشة الرئيسية لمنع فصل التطبيق وإضافة أي ناسخ بضغطة واحدة + تحسين شبكات 3G وتبريد إضافي.",
+  "notesEn": "Update v2.3.6: Fixed eFootball 0% live-update freeze + 1-tap Home buttons for Prevent Disconnect & Cloner Picker + 3G optimization & extra thermal tuning.",
+  "betaLockMessageAr": "تحديث v2.3.6 متاح وإلزامي الآن (إصلاح توقف التنزيل 0% + أزرار منع الفصل والناسخ في الرئيسية) — اضغط تحديث وتثبيت الآن!",
+  "betaLockMessageEn": "Update v2.3.6 is available and required now (0% download freeze fix + 1-tap Home cloner & background fix) — tap Update Now!",
+  "blockedIds": []
 }
