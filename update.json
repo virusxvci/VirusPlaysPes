@@ -12,5 +12,11 @@
   "blockedIds": [],
   "ultimateActive": true,
   "ultimateMinVersionCode": 1,
-  "ultimateBlockedIds": []
+  "ultimateBlockedIds": [],
+  "ultimateVersionCode": 2,
+  "ultimateVersionName": "2.4.1-Ultimate",
+  "ultimateApkUrl": "https://github.com/virusxvci/VirusPlaysPes/releases/download/v2.4.1-ultimate/VirusPlaysPes-Ultimate-v2.4.1.apk",
+  "ultimateSha256": "652c0e24544af2f3e6541f50582aa8e992f0125aef9207b369f723c5a8d97e6d",
+  "ultimateNotesAr": "إضافة زر تجديد مسار البحث وفحص الشبكة (Pro) لحل بطء إيجاد الخصوم على شبكات الداتا + دعم تحديثات الألتيميت المنفصلة",
+  "ultimateNotesEn": "Added 1-tap Pro Matchmaking Route Refresh & NAT Check for strict carrier mobile data + isolated Ultimate OTA updates"
 }
