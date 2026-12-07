@@ -10,7 +10,7 @@
   "betaLockMessageAr": "تحديث v2.3.6 متاح وإلزامي الآن (إصلاح توقف التنزيل 0% + أزرار منع الفصل والناسخ في الرئيسية) — اضغط تحديث وتثبيت الآن!",
   "betaLockMessageEn": "Update v2.3.6 is available and required now (0% download freeze fix + 1-tap Home cloner & background fix) — tap Update Now!",
   "blockedIds": [],
-  "ultimateActive": false,
+  "ultimateActive": true,
   "ultimateMinVersionCode": 1,
   "ultimateBlockedIds": []
 }
