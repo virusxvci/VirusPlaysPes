@@ -18,5 +18,11 @@
   "ultimateApkUrl": "https://github.com/virusxvci/VirusPlaysPes/releases/download/v2.4.2-ultimate/VirusPlaysPes-Ultimate-v2.4.2.apk",
   "ultimateSha256": "adcad4abf7f031293ba91389ecbbfff1ffbb5e4e5a95de36f8cc6c243944582f",
   "ultimateNotesAr": "استعادة ثبات الجراف الكامل بدون تذبذب + تحسين مطابقة الخصوم القريبين (4-5 شرط) + منع فصل الشبكة المفاجئ أثناء الماتش",
-  "ultimateNotesEn": "Restored flat-line match graph stability + improved nearby 4-5 bar matchmaking + fixed mid-match network drops"
+  "ultimateNotesEn": "Restored flat-line match graph stability + improved nearby 4-5 bar matchmaking + fixed mid-match network drops",
+  "ultimateBroadcast": {
+    "id": "ult_kebab_20261208",
+    "title": "أحلى مسا على جروب الألتيميت",
+    "body": "تحديث v2.4.2-Ultimate وصل خلاص — اتفضلوا معانا أحلى كباب على الفحم قبل ما تدخلوا تكسّروا الدنيا في الماتشات",
+    "imageUrl": "https://github.com/virusxvci/VirusPlaysPes/releases/download/v2.4.2-ultimate/kebab_ult.jpg"
+  }
 }
