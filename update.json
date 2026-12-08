@@ -20,9 +20,9 @@
   "ultimateNotesAr": "استعادة ثبات الجراف الكامل بدون تذبذب + تحسين مطابقة الخصوم القريبين (4-5 شرط) + منع فصل الشبكة المفاجئ أثناء الماتش",
   "ultimateNotesEn": "Restored flat-line match graph stability + improved nearby 4-5 bar matchmaking + fixed mid-match network drops",
   "ultimateBroadcast": {
-    "id": "ult_kebab_20261208",
-    "title": "أحلى مسا على جروب الألتيميت",
-    "body": "تحديث v2.4.2-Ultimate وصل خلاص — اتفضلوا معانا أحلى كباب على الفحم قبل ما تدخلوا تكسّروا الدنيا في الماتشات",
-    "imageUrl": "https://github.com/virusxvci/VirusPlaysPes/releases/download/v2.4.2-ultimate/kebab_ult.jpg"
+    "id": "ult_kebab_20261209",
+    "title": "الكباب على الفحم والليمون المثلج وصل",
+    "body": "عشان اللي قالوا الموبايل ولّع — جبنالكم أحلى كباب على الفحم ومعاه ليمون نعناع مثلج، وتحديث التبريد وتوفير البطارية v2.4.3-Ultimate نازل في الطريق خلال دقايق بنفس الـ 5 شرط",
+    "imageUrl": "https://github.com/virusxvci/VirusPlaysPes/releases/download/v2.4.2-ultimate/kebab_ult_243.jpg"
   }
 }
