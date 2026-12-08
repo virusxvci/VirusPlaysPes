@@ -11,7 +11,7 @@
   "betaLockMessageEn": "A new required update is available — please update to the latest version to continue.",
   "blockedIds": [],
   "ultimateActive": true,
-  "ultimateMinVersionCode": 2,
+  "ultimateMinVersionCode": 3,
   "ultimateBlockedIds": [],
   "ultimateVersionCode": 3,
   "ultimateVersionName": "2.4.2-Ultimate",
