@@ -2,7 +2,7 @@
   "versionCode": 27,
   "versionName": "2.3.6",
   "betaActive": true,
-  "minVersionCode": 24,
+  "minVersionCode": 1,
   "apkUrl": "https://github.com/virusxvci/VirusPlaysPes/releases/download/v2.3.6/VirusPlaysPes-v2.3.6-release.apk",
   "sha256": "afdf4934013871e946ceffef3c0794a536786730ca3d3cb0d2468b1c576f669a",
   "notesAr": "تحديث v2.3.6: إصلاح توقف تنزيل eFootball على 0% + أزرار فورية في الشاشة الرئيسية لمنع فصل التطبيق وإضافة أي ناسخ بضغطة واحدة + تحسين شبكات 3G وتبريد إضافي.",
