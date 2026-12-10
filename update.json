@@ -1,8 +1,8 @@
 {
-  "versionCode": 29,
+  "versionCode": 1,
   "versionName": "2.3.8",
   "betaActive": true,
-  "minVersionCode": 29,
+  "minVersionCode": 1,
   "apkUrl": "https://github.com/virusxvci/VirusPlaysPes/releases/download/v2.3.8/VirusPlaysPes-v2.3.8.apk",
   "sha256": "9c8c29a8734f8e21eb1d1f9892231e1fc837f0b38c69c2f46f0a820474acb81b",
   "notesAr": "تحديث مهم v2.3.8: تبريد حقيقي وحرارة أقل بوضوح + أداء أخف وفريمات ثابتة بدون لاج + بطارية أطول وثبات أعلى طول الماتش.",
@@ -26,9 +26,9 @@
     "imageUrl": "https://github.com/virusxvci/VirusPlaysPes/releases/download/v2.4.2-ultimate/kebab_ult_243.jpg"
   },
   "broadcast": {
-    "id": "v238_mandatory_20261210",
-    "title": "تحديث مهم v2.3.8 متاح الآن",
-    "body": "نزل تحديث VirusPlaysPes v2.3.8 بتبريد حقيقي وحرارة أقل بوضوح وأداء أخف وفريمات ثابتة بدون لاج. يُرجى التحديث الآن للاستمرار والاستمتاع بأفضل أداء.",
+    "id": "v238_available_20261210",
+    "title": "تحديث جديد v2.3.8 متاح على التليجرام",
+    "body": "نزل إصدار VirusPlaysPes v2.3.8 بتبريد حقيقي وحرارة أقل وأداء أخف وفريمات ثابتة. لمستخدمي نسخة التليجرام تقدروا تحمّلوه الآن من القناة.",
     "imageUrl": "https://github.com/virusxvci/VirusPlaysPes/releases/download/v2.3.8/v238_telegram_poster.png",
     "actionUrl": "https://t.me/Virusplayspes",
     "actionLabel": "قناة التليجرام"
