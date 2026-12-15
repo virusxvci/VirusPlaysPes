@@ -1,0 +1,13 @@
+{
+  "versionCode": 2,
+  "versionName": "2.0.1-glass-beta",
+  "betaActive": true,
+  "minVersionCode": 2,
+  "exeUrl": "https://github.com/virusxvci/VirusPlaysPes/releases/download/pc-v2.0.1-beta/VirusPlaysPC-GlassBeta.exe",
+  "sha256": "d519f62194d2c5ce58f584f8b1d5ba373e9b5b5ff7171f0a4ed13cf0cfe65748",
+  "notesAr": "تحديث v2.0.1: إصلاح جذري لوضع Force P2P (عدم حظر سيرفرات STUN/ICE + حظر فوري لبورتات السيرفرات + Telemetry حي).",
+  "notesEn": "Update v2.0.1: Critical Force P2P fix (STUN/ICE passthrough + instant relay port drop + 45s live telemetry).",
+  "betaLockMessageAr": "تحديث v2.0.1 متاح الآن (إصلاح هام لـ Force P2P) — اضغط تحديث وتثبيت الآن!",
+  "betaLockMessageEn": "Update v2.0.1 is available now (critical Force P2P fix) — click Update Now!",
+  "blockedIds": []
+}
