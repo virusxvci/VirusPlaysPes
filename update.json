@@ -7,8 +7,8 @@
   "sha256": "9c8c29a8734f8e21eb1d1f9892231e1fc837f0b38c69c2f46f0a820474acb81b",
   "notesAr": "تحديث مهم v2.3.8: تبريد حقيقي وحرارة أقل بوضوح + أداء أخف وفريمات ثابتة بدون لاج + بطارية أطول وثبات أعلى طول الماتش.",
   "notesEn": "Important Update v2.3.8: True cooling and noticeably lower heat + lighter performance with stable FPS + longer battery life and higher match stability.",
-  "betaLockMessageAr": "يتوفر تحديث جديد مهم — يرجى التحديث لأحدث نسخة للاستمرار.",
-  "betaLockMessageEn": "A new required update is available — please update to the latest version to continue.",
+  "betaLockMessageAr": "تم إيقاف النسخة التجريبية — النسخة الرسمية VirusPlays متاحة الآن على Google Play. احذف هذه النسخة أولاً، ثم افتح Google Play وابحث عن VirusPlays أو ادخل على virusplays.top لتحميلها.",
+  "betaLockMessageEn": "This beta version has ended — the official VirusPlays app is now live on Google Play. Uninstall this old app first, then open Google Play and search for VirusPlays or visit virusplays.top.",
   "blockedIds": [],
   "ultimateActive": true,
   "ultimateMinVersionCode": 8,
@@ -20,17 +20,19 @@
   "ultimateNotesAr": "تحديث أصحاب السر v2.5.2-Ultimate: درع حماية متكامل ضد الـ Ending Match والانقطاع المفاجئ، ثبات أعلى لمسار اللعب على الداتا والواي فاي ضد الهزات العابرة، وحماية ذكية تلقائية للحساب عند تذبذب الشبكة.",
   "ultimateNotesEn": "Ashab Al-Sir v2.5.2-Ultimate: Integrated Ending Match & account safety shield, stronger match connection continuity across transient 4G/Wi-Fi blips, and automatic safety cooldown on unstable carrier lines.",
   "ultimateBroadcast": {
-    "id": "ult_252_antivoid_20261219",
-    "title": "تحديث أمان أصحاب السر v2.5.2-Ultimate",
-    "body": "نزل تحديث أصحاب السر v2.5.2-Ultimate بدرع حماية جديد ضد الـ Ending Match والانقطاع المفاجئ وحماية تلقائية للحساب على الشبكات المتذبذبة — حدّثوا وجرّبوا وقولولي رأيكم!",
-    "imageUrl": "https://github.com/virusxvci/VirusPlaysPes/releases/download/v2.4.2-ultimate/kebab_ult_243.jpg"
+    "id": "play_launch_ult_20261227",
+    "title": "VirusPlays رسمياً على Google Play",
+    "body": "النسخة الرسمية الكاملة بواجهة Liquid Glass نزلت دلوقتي على Google Play، والنسخة التجريبية هتقف خلال أيام! اضغط الزرار تحت وحمّل النسخة الرسمية مباشرة بضغطة واحدة (بتتثبت بدون أي تعارض)، وشاركنا تجربتك ورأيك على المتجر لدعم التطبيق!",
+    "imageUrl": "https://raw.githubusercontent.com/virusxvci/VirusPlaysPes/main/assets/play_launch_official.jpg",
+    "actionUrl": "https://play.google.com/store/apps/details?id=com.virusplayspes.app&referrer=utm_source%3Dultimate_vip%26utm_campaign%3Dplay_migration",
+    "actionLabel": "تحميل من Google Play"
   },
   "broadcast": {
-    "id": "v238_available_20261210",
-    "title": "تحديث جديد v2.3.8 متاح على التليجرام",
-    "body": "نزل إصدار VirusPlaysPes v2.3.8 بتبريد حقيقي وحرارة أقل وأداء أخف وفريمات ثابتة. لمستخدمي نسخة التليجرام تقدروا تحمّلوه الآن من القناة.",
-    "imageUrl": "https://github.com/virusxvci/VirusPlaysPes/releases/download/v2.3.8/v238_telegram_poster.png",
-    "actionUrl": "https://t.me/Virusplayspes",
-    "actionLabel": "قناة التليجرام"
+    "id": "play_launch_direct_20261227",
+    "title": "VirusPlays رسمياً على Google Play",
+    "body": "النسخة التجريبية هتقف خلال أيام، والنسخة الرسمية الكاملة بواجهة Liquid Glass نزلت على Google Play! خطوات النقل الصحيحة:\n1- اضغط الزرار تحت لفتح Google Play (لا تحذف قبل الفتح)\n2- من داخل صفحة Google Play اضغط «إلغاء التثبيت / Uninstall» الأول — ما تضغطش تحديث\n3- استنى ثانيتين واضغط «تثبيت / Install» وانطلق!",
+    "imageUrl": "https://raw.githubusercontent.com/virusxvci/VirusPlaysPes/main/assets/play_launch_direct.jpg",
+    "actionUrl": "https://play.google.com/store/apps/details?id=com.virusplayspes.app&referrer=utm_source%3Ddirect_ota%26utm_campaign%3Dplay_migration",
+    "actionLabel": "تحميل من Google Play"
   }
 }
